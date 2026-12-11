@@ -37,7 +37,7 @@ jobs:
     name: Python Compatibility Matrix
     permissions:
       contents: read
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-compatibility.yml@79bf84c73af866a34f968262f2631f938c659d77  # main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-compatibility.yml@ed8f9e5f729c9093656b2c618b070782b2bd6736  # main
     with:
       # requires-python is >=3.12,<3.14; the app ships as a Linux container.
       python-versions: '["3.12", "3.13"]'
